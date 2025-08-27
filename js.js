@@ -210,7 +210,7 @@ function f2() {
 function f3() {
   let x = 0;
   f1(); // доступ к переменной по созданию функции,  а не по вызову то есть 3ка из f2 стала 4
-  return x;
+  return x; // 0
 }
 console.log(f2()); // 3
 console.log(f3()); // 0
@@ -387,3 +387,4 @@ function foo4(funcArg) {
 }
 
 foo4(foo3); //10
+
